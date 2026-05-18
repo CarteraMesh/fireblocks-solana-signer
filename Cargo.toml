@@ -33,7 +33,7 @@ tracing = { version = "0.1" }
 [dev-dependencies]
 anyhow = "1"
 dotenvy = "0.15"
-solana-account-decoder = { version = "3" }
+solana-account-decoder = { version = "4" }
 solana-client = { version = "3", default-features = false }
 solana-system-interface = { version = "3", features = ["bincode"] }
 spl-memo-interface = { version = "2" }
