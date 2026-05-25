@@ -34,7 +34,7 @@ tracing = { version = "0.1" }
 anyhow = "1"
 dotenvy = "0.15"
 solana-account-decoder = { version = "3" }
-solana-client = { version = "3", default-features = false }
+solana-client = { version = "4", default-features = false }
 solana-system-interface = { version = "3", features = ["bincode"] }
 spl-memo-interface = { version = "2" }
 test_macros = { path = "tests/test_macros" }
