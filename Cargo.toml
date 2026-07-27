@@ -18,7 +18,7 @@ rustls-tls = ["fireblocks-signer-transport/rustls-tls"]
 gpg = ["fireblocks-config/gpg"]
 
 [dependencies]
-base64 = { version = "0.22" }
+base64 = { version = "0.23" }
 bincode = "1"
 bon = "3.6.4"
 fireblocks-config = { version = "0.1" }
